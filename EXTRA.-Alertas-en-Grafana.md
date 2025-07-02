@@ -9,11 +9,11 @@ Las alertas vienen funcionan con dos elementos:
 
 Los medios disponibles para enviar alertas de Grafana son los que vienen en esta imagen:
 
-![extra4](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-Dansarasix-DML/blob/main/img/alertas.png)
+![extra4](https://github.com/Dansarasix-DML/Proyecto-final-Big-Data/blob/main/img/alertas.png)
 
 En nuestro caso, hemos usado **Discord** para probar las alertas. Para ello, debemos crear un punto de contacto y seleccionar "Discord". Debemos introducir una URL de un Webhook creado en un servidor de Discord (solamente los administradores pueden hacerlo accediendo a "Integraciones" y la sección de los Webhooks).
 
-![extra1](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-Dansarasix-DML/blob/main/img/Captura%20de%20pantalla%202025-06-13%20111649.png)
+![extra1](https://github.com/Dansarasix-DML/Proyecto-final-Big-Data/blob/main/img/Captura%20de%20pantalla%202025-06-13%20111649.png)
 
 Con nuestro Webhook seleccionado, escogemos por defecto el título y el mensaje de Discord y ya estaría listo.
 
@@ -21,11 +21,11 @@ Lo siguiente sería definir una regla para que salte cuando en una consulta se c
 
 Aquí he definido una de temperatura y otra de glucosa.
 
-![extra2](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-Dansarasix-DML/blob/main/img/Captura%20de%20pantalla%202025-06-15%20184307.png)
+![extra2](https://github.com/Dansarasix-DML/Proyecto-final-Big-Data/blob/main/img/Captura%20de%20pantalla%202025-06-15%20184307.png)
 
 Tras haber emparejado las alertas al punto de contacto, las alertas empiezan a llegar en el momento que las condiciones se cumplen.
 
-![extra3](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-Dansarasix-DML/blob/main/img/Captura%20de%20pantalla%202025-06-15%20184248.png)
+![extra3](https://github.com/Dansarasix-DML/Proyecto-final-Big-Data/blob/main/img/Captura%20de%20pantalla%202025-06-15%20184248.png)
 
 ### Problemas encontrados
 
